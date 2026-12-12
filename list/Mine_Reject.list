@@ -11,3 +11,22 @@ DOMAIN,api.msn.com
 DOMAIN,browser.events.data.msn.com
 DOMAIN,img-s-msn-com.akamaized.net
 DOMAIN-SUFFIX,gdmf.apple.com # Apple设备检查更新
+
+# 运营商 DM / 设备管理
+DOMAIN-SUFFIX,fxltsbl.com
+DOMAIN-SUFFIX,zzhc.vnet.cn
+DOMAIN-SUFFIX,typdm.tydevice.com
+DOMAIN-SUFFIX,dm.wo.com.cn
+
+# 系统遥测 / 安装上报
+DOMAIN-SUFFIX,event-log.cnbj1.mi-fds.com
+DOMAIN-SUFFIX,api.installer.xiaomi.com
+
+# 反诈 / 风控上报
+DOMAIN-SUFFIX,detection-aigc.engine.miui.com
+DOMAIN-SUFFIX,eps.caict.ac.cn
+DOMAIN-SUFFIX,gateway-papa.cloud.weizhi.com
+DOMAIN-SUFFIX,fraud-detection.engine.miui.com
+DOMAIN-SUFFIX,antispam.sec.miui.com
+DOMAIN-SUFFIX,flash.sec.miui.com
+DOMAIN-SUFFIX,fzlm.org.cn
