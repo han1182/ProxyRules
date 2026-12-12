@@ -11,6 +11,7 @@ DOMAIN,api.msn.com
 DOMAIN,browser.events.data.msn.com
 DOMAIN,img-s-msn-com.akamaized.net
 DOMAIN-SUFFIX,gdmf.apple.com # Apple设备检查更新
+DOMAIN-SUFFIX,zztfly.com
 
 # 运营商 DM / 设备管理
 DOMAIN-SUFFIX,fxltsbl.com
